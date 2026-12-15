@@ -1,77 +1,77 @@
-# 🏟️ Halı Saha Rezervasyon & Yönetim Sistemi
+# 🏟️ Astroturf Pitch Reservation & Management System
 
 <div align="center">
-  <img src="screenshots/Giriş sayfası.png" alt="Ana Sayfa" width="800">
+  <img src="screenshots/Giriş sayfası.png" alt="Home Page" width="800">
   <br><br>
 
-  [![Lisans](https://img.shields.io/badge/Lisans-MIT-yellow.svg)](LICENSE)
+  [![License](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
   [![PHP](https://img.shields.io/badge/PHP-8.0%2B-blue)](https://www.php.net/)
   [![MySQL](https://img.shields.io/badge/MySQL-8.0-orange)](https://www.mysql.com/)
   [![Bootstrap](https://img.shields.io/badge/Bootstrap-5.3-purple)](https://getbootstrap.com/)
-  [![Durum](https://img.shields.io/badge/Durum-Aktif-success)]()
+  [![Status](https://img.shields.io/badge/Status-Active-success)]()
 
   <p>
-    <b>Modern, kullanıcı dostu ve kapsamlı bir halı saha yönetim platformu.</b><br>
-    Tesis sahiplerini oyuncularla buluştururken, oyunlaştırma ve sosyal özelliklerle deneyimi zenginleştirir.
+    <b>A modern, user-friendly, and comprehensive astroturf pitch management platform.</b><br>
+    Connects facility owners with players while enriching the experience through gamification and social features.
   </p>
 </div>
 
 ---
 
-## 🌟 Öne Çıkan Özellikler
+## 🌟 Key Features
 
-Bu proje, sadece bir rezervasyon sistemi değil, tam teşekküllü bir **spor ekosistemidir**.
+This project is not just a reservation system, but a full-fledged **sports ecosystem**.
 
-### 👤 Oyuncular İçin
-*   **🔍 Akıllı Arama:** İlçe, fiyat ve özelliklere göre en uygun sahaları bulun.
-*   **📅 Hızlı Rezervasyon:** Anlık müsaitlik takvimi üzerinden saniyeler içinde yerinizi ayırtın.
-*   **💳 Dijital Cüzdan:** Bakiye yükleyin, harcamalarınızı yönetin ve **Bonus** kazanın.
-*   **🎮 Oyunlaştırma (Gamification):**
-    *   Günlük ve haftalık görevleri tamamlayın.
-    *   Rozetler kazanın (Gol Kralı, Sadık Müşteri vb.).
-    *   Liderlik tablosunda üst sıralara tırmanın.
-*   **💬 Sosyal Arayüz:** Yorum yapın, puan verin ve favori sahalarınızı listeleyin.
+### 👤 For Players
+-   **🔍 Smart Search:** Find the best pitches by district, price, and amenities.
+-   **📅 Fast Booking:** Reserve your spot in seconds via the real-time availability calendar.
+-   **💳 Digital Wallet:** Top up your balance, manage your expenses, and earn **Bonuses**.
+-   **🎮 Gamification:**
+  -   Complete daily and weekly quests.
+  -   Earn badges (Top Scorer, Loyal Customer, etc.).
+  -   Climb to the top of the leaderboard.
+-   **💬 Social Interface:** Leave reviews, rate pitches, and list your favorite venues.
 
-### 🏢 Tesis Sahipleri İçin
-*   **📊 Yönetim Paneli:** Tesislerinizi, sahalarınızı ve fiyatlarınızı kolayca yönetin.
-*   **✅ Rezervasyon Onayı:** Gelen talepleri tek tıkla onaylayın veya reddedin.
-*   **📈 Analiz:** Doluluk oranlarını ve müşteri geri bildirimlerini takip edin.
+### 🏢 For Facility Owners
+-   **📊 Management Panel:** Easily manage your facilities, pitches, and pricing.
+-   **✅ Booking Approval:** Approve or reject incoming requests with a single click.
+-   **📈 Analytics:** Track occupancy rates and customer feedback.
 
-### 🛡️ Admin (Yönetici) Modülü
-*   **Sistem Kontrolü:** Tüm kullanıcıları, tesisleri ve finansal hareketleri denetleyin.
-*   **Raporlama:** Şehir bazlı kullanım ve gelir raporlarına erişin.
+### 🛡️ Admin Module
+-   **System Control:** Monitor all users, facilities, and financial transactions.
+-   **Reporting:** Access city-based usage and revenue reports.
 
 ---
 
-## 📸 Ekran Görüntüleri ve Görsel Tur
+## 📸 Screenshots and Visual Tour
 
-Projeyi keşfetmek için aşağıdaki kategorilere tıklayarak ekran görüntülerini inceleyebilirsiniz.
+Click on the categories below to explore the project through screenshots.
 
 <details>
-<summary><b>🏟️ Saha Keşfi ve Arama (Tıklayın)</b></summary>
+<summary><b>🏟️ Pitch Discovery & Search (Click to expand)</b></summary>
 <br>
 <table>
   <tr>
     <td width="50%">
-      <b>İstanbul Halı Sahaları</b><br>
-      Tüm sahaları harita veya liste görünümünde inceleyin.<br>
+      <b>Istanbul Astroturf Pitches</b><br>
+      Browse all pitches in map or list view.<br>
       <img src="screenshots/İstanbul halı sahaları.png" width="100%">
     </td>
     <td width="50%">
-      <b>Saha Detayı</b><br>
-      Tesis özelliklerini, fotoğraflarını ve yorumlarını görün.<br>
+      <b>Pitch Details</b><br>
+      View facility amenities, photos, and reviews.<br>
       <img src="screenshots/Örnek saha.png" width="100%">
     </td>
   </tr>
   <tr>
     <td width="50%">
-      <b>Müsait Sahalar</b><br>
-      Anlık boş saatleri görüntüleyin.<br>
+      <b>Available Pitches</b><br>
+      View real-time open time slots.<br>
       <img src="screenshots/Müsait sahalar.png" width="100%">
     </td>
     <td width="50%">
-      <b>Haftanın Popüler Sahaları</b><br>
-      En çok tercih edilen sahaları keşfedin.<br>
+      <b>Popular Pitches of the Week</b><br>
+      Discover the most preferred pitches.<br>
       <img src="screenshots/Haftanın popüler sahaları.png" width="100%">
     </td>
   </tr>
@@ -79,18 +79,18 @@ Projeyi keşfetmek için aşağıdaki kategorilere tıklayarak ekran görüntül
 </details>
 
 <details>
-<summary><b>📅 Rezervasyon ve Cüzdan İşlemleri (Tıklayın)</b></summary>
+<summary><b>📅 Booking & Wallet Operations (Click to expand)</b></summary>
 <br>
 <table>
   <tr>
     <td width="50%">
-      <b>Rezervasyon Oluşturma</b><br>
-      Kolay arayüz ile hızlıca rezervasyon yapın.<br>
+      <b>Create Reservation</b><br>
+      Book quickly through an intuitive interface.<br>
       <img src="screenshots/Rezervasyon oluşturma.png" width="100%">
     </td>
     <td width="50%">
-      <b>Bakiye Yükleme</b><br>
-      Güvenli ödeme ve cüzdan yönetimi.<br>
+      <b>Top Up Balance</b><br>
+      Secure payment and wallet management.<br>
       <img src="screenshots/Bakiye yükleme.png" width="100%">
     </td>
   </tr>
@@ -98,18 +98,18 @@ Projeyi keşfetmek için aşağıdaki kategorilere tıklayarak ekran görüntül
 </details>
 
 <details>
-<summary><b>🎮 Oyunlaştırma ve Görevler (Tıklayın)</b></summary>
+<summary><b>🎮 Gamification & Quests (Click to expand)</b></summary>
 <br>
 <table>
   <tr>
     <td width="50%">
-      <b>Günlük Görevler</b><br>
-      Günlük aktivitelerle puan kazanın.<br>
+      <b>Daily Quests</b><br>
+      Earn points through daily activities.<br>
       <img src="screenshots/Günlük görevler.png" width="100%">
     </td>
     <td width="50%">
-      <b>Haftalık Görevler</b><br>
-      Daha büyük ödüller için zorlu görevleri tamamlayın.<br>
+      <b>Weekly Quests</b><br>
+      Complete challenging quests for bigger rewards.<br>
       <img src="screenshots/Haftalık görevler.png" width="100%">
     </td>
   </tr>
@@ -117,30 +117,30 @@ Projeyi keşfetmek için aşağıdaki kategorilere tıklayarak ekran görüntül
 </details>
 
 <details>
-<summary><b>⚙️ Yönetim Panelleri (Tıklayın)</b></summary>
+<summary><b>⚙️ Management Panels (Click to expand)</b></summary>
 <br>
 <table>
   <tr>
     <td width="50%">
-      <b>Admin Paneli</b><br>
-      Sistemin genel durumu ve istatistikler.<br>
+      <b>Admin Panel</b><br>
+      Overall system status and statistics.<br>
       <img src="screenshots/Admin paneli.png" width="100%">
     </td>
     <td width="50%">
-      <b>Tesis Yönetim Paneli</b><br>
-      Tesis sahipleri için kontrol merkezi.<br>
+      <b>Facility Management Panel</b><br>
+      Control center for facility owners.<br>
       <img src="screenshots/Tesis yönetim paneli.png" width="100%">
     </td>
   </tr>
     <tr>
     <td width="50%">
-      <b>Kullanıcı Sayfası</b><br>
-      Kullanıcıların profil ve etkinlik geçmişi.<br>
+      <b>User Page</b><br>
+      Users' profiles and activity history.<br>
       <img src="screenshots/Kullanıcı sayfası.png" width="100%">
     </td>
     <td width="50%">
-      <b>Tesis Sahibi Paneli</b><br>
-      Detaylı tesis yönetimi.<br>
+      <b>Facility Owner Panel</b><br>
+      Detailed facility management.<br>
       <img src="screenshots/Tesis sahibi paneli.png" width="100%">
     </td>
   </tr>
@@ -149,40 +149,40 @@ Projeyi keşfetmek için aşağıdaki kategorilere tıklayarak ekran görüntül
 
 ---
 
-## 🚀 Teknoloji Yığını
+## 🚀 Tech Stack
 
-| Bileşen | Teknoloji | Açıklama |
+| Component | Technology | Description |
 | :--- | :--- | :--- |
-| **Backend** | ![PHP](https://img.shields.io/badge/-PHP-777BB4?style=flat&logo=php&logoColor=white) | PHP 8.x, PDO, OOP Mimarisi |
-| **Veritabanı** | ![MySQL](https://img.shields.io/badge/-MySQL-4479A1?style=flat&logo=mysql&logoColor=white) | İlişkisel Tasarım, Stored Procedures |
-| **Frontend** | ![HTML5](https://img.shields.io/badge/-HTML5-E34F26?style=flat&logo=html5&logoColor=white) ![CSS3](https://img.shields.io/badge/-CSS3-1572B6?style=flat&logo=css3&logoColor=white) | Modern ve Responsive Tasarım |
-| **UI Framework** | ![Bootstrap](https://img.shields.io/badge/-Bootstrap-563D7C?style=flat&logo=bootstrap&logoColor=white) | Hızlı ve esnek arayüz geliştirme |
-| **Scripting** | ![JavaScript](https://img.shields.io/badge/-JavaScript-F7DF1E?style=flat&logo=javascript&logoColor=black) | Dinamik etkileşimler ve AJAX |
+| **Backend** | ![PHP](https://img.shields.io/badge/-PHP-777BB4?style=flat&logo=php&logoColor=white) | PHP 8.x, PDO, OOP Architecture |
+| **Database** | ![MySQL](https://img.shields.io/badge/-MySQL-4479A1?style=flat&logo=mysql&logoColor=white) | Relational Design, Stored Procedures |
+| **Frontend** | ![HTML5](https://img.shields.io/badge/-HTML5-E34F26?style=flat&logo=html5&logoColor=white) ![CSS3](https://img.shields.io/badge/-CSS3-1572B6?style=flat&logo=css3&logoColor=white) | Modern and Responsive Design |
+| **UI Framework** | ![Bootstrap](https://img.shields.io/badge/-Bootstrap-563D7C?style=flat&logo=bootstrap&logoColor=white) | Fast and flexible UI development |
+| **Scripting** | ![JavaScript](https://img.shields.io/badge/-JavaScript-F7DF1E?style=flat&logo=javascript&logoColor=black) | Dynamic interactions and AJAX |
 
 ---
 
-## 🛠️ Kurulum ve Başlangıç
+## 🛠️ Installation & Getting Started
 
-Bu projeyi kendi ortamınızda çalıştırmak için aşağıdaki adımları takip edin.
+Follow the steps below to run this project in your local environment.
 
-### Gereksinimler
-*   PHP 8.0 veya üzeri
-*   MySQL Veritabanı
-*   Apache/Nginx Web Sunucusu (XAMPP, WAMP, MAMP önerilir)
+### Prerequisites
+-   PHP 8.0 or higher
+-   MySQL Database
+-   Apache/Nginx Web Server (XAMPP, WAMP, MAMP recommended)
 
-### Adım Adım Kurulum
+### Step-by-Step Installation
 
-1.  **Depoyu İndirin:**
-    Dosyaları web sunucunuzun kök dizinine (`www` veya `htdocs`) kopyalayın.
+1.  **Download the Repository:**
+    Copy the files to your web server's root directory (`www` or `htdocs`).
 
-2.  **Veritabanı Kurulumu:**
-    *   `phpMyAdmin` veya bir SQL istemcisi açın.
-    *   Yeni bir veritabanı oluşturun (Örn: `halisaha_db`).
-    *   Proje klasöründeki SQL dosyasını (`halisaha_db.sql` veya en güncel sürüm) içe aktarın.
+2.  **Database Setup:**
+-   Open `phpMyAdmin` or an SQL client.
+  -   Create a new database (e.g., `halisaha_db`).
+  -   Import the SQL file from the project folder (`halisaha_db.sql` or the latest version).
 
-3.  **Yapılandırma:**
-    *   `includes/db.php` dosyasını bir metin editörü ile açın.
-    *   Veritabanı bağlantı ayarlarını kendi sunucunuza göre düzenleyin:
+3.  **Configuration:**
+-   Open `includes/db.php` with a text editor.
+  -   Configure the database connection settings according to your server:
         ```php
         $host = 'localhost';
         $dbname = 'halisaha_db';
@@ -190,63 +190,63 @@ Bu projeyi kendi ortamınızda çalıştırmak için aşağıdaki adımları tak
         $password = '';
         ```
 
-4.  **Çalıştırın!**
-    *   Tarayıcınızı açın ve `http://localhost/halisaha` adresine gidin.
-    *   **Yönetici Girişi:** (Varsayılan kullanıcı bilgileri veritabanında mevcuttur veya `admin` tablosunu kontrol edin).
+4.  **Run the Application!**
+-   Open your browser and navigate to `http://localhost/halisaha`.
+  -   **Admin Login:** (Default credentials are available in the database, or check the `admin` table).
 
 > [!WARNING]
-> **Veritabanı Hakkında Not:** Projede kullanılan veritabanı dosyası (`halisaha_db.sql`), içerisinde gerçek kullanıcılara ait kişisel veriler olduğu için güvenlik ve gizlilik nedeniyle bu repoya **dahil edilmemiştir**. Projeyi test etmek için kendi yerel veritabanınızı oluşturabilir veya örnek veri setleri ile tabloları yapılandırabilirsiniz.
+> **Note Regarding the Database:** The database file used in this project (`halisaha_db.sql`) is **not included** in this repository due to security and privacy reasons, as it contains personal data of real users. To test the project, you can create your own local database or populate the tables with sample datasets.
 
 ---
 
-## 📂 Proje Yapısı
+## 📂 Project Structure
 
 ```bash
 halisaha/
-├── 📂 assets/          # Stil (CSS), Script (JS) ve Resim dosyaları
-├── 📂 include/         # Çekirdek PHP dosyaları (Veritabanı, Header, Footer)
-├── 📂 screenshots/     # Proje tanıtım görselleri
-├── index.php           # Ana karşılama sayfası
-├── login.php           # Kullanıcı giriş modülü
-├── register.php        # Kayıt olma modülü
-├── profil.php          # Kullanıcı profil yönetimi
-├── tesis_detay.php     # Saha detay ve rezervasyon sayfası
-├── cuzdan.php          # Bakiye ve finans işlemleri
-├── admin_panel.php     # Yönetici kontrol merkezi
-└── README.md           # Proje dokümantasyonu
+├── 📂 assets/          # Style (CSS), Script (JS), and Image files
+├── 📂 include/         # Core PHP files (Database, Header, Footer)
+├── 📂 screenshots/     # Project showcase images
+├── index.php           # Main landing page
+├── login.php           # User login module
+├── register.php        # Registration module
+├── profil.php          # User profile management
+├── tesis_detay.php     # Pitch details and booking page
+├── cuzdan.php          # Balance and financial transactions
+├── admin_panel.php     # Administrator control center
+└── README.md           # Project documentation
 ```
 
 ---
 
-## 🤝 Katkıda Bulunma
+## 🤝 Contributing
 
-Açık kaynak dünyasını seviyoruz! Katkıda bulunmak isterseniz:
+We love the open-source community! If you would like to contribute:
 
-1.  Projeyi **fork**layın.
-2.  Yeni bir **branch** oluşturun (`git checkout -b feature/yeni-ozellik`).
-3.  Değişikliklerinizi **commit**leyin (`git commit -m 'Harika bir özellik ekledim'`).
-4.  Branch'inizi **push**layın (`git push origin feature/yeni-ozellik`).
-5.  Bir **Pull Request** açın.
-
----
-
-## 📄 Lisans
-
-Bu proje **MIT Lisansı** ile lisanslanmıştır. Detaylar için [LICENSE](LICENSE) dosyasına göz atabilirsiniz.
+1.  **Fork** the project.
+2.  Create a new **branch** (`git checkout -b feature/new-feature`).
+3.  **Commit** your changes (`git commit -m 'Added an awesome feature'`).
+4.  **Push** to your branch (`git push origin feature/new-feature`).
+5.  Open a **Pull Request**.
 
 ---
 
-## 👥 Katkıda Bulunanlar
+## 📄 License
 
-Bu projede emeği geçenler:
+This project is licensed under the **MIT License**. See the [LICENSE](LICENSE) file for details.
 
-*   **Fatih Korkmaz**
-*   **Muhammet Emin Başar**
-*   **Murat Efe Nalbant**
-*   **Yusuf Dünya**
+---
+
+## 👥 Contributors
+
+People who contributed to this project:
+
+-   **Fatih Korkmaz**
+-   **Muhammet Emin Başar**
+-   **Murat Efe Nalbant**
+-   **Yusuf Dünya**
 
 ---
 
 <div align="center">
-  <b>🌟 Beğendiyseniz yıldız vermeyi unutmayın!</b>
+  <b>🌟 Don't forget to give a star if you liked it!</b>
 </div>
